@@ -1,0 +1,8 @@
+{
+  "name": "Mitarida",
+  "description": "A meter reader application to track and export meter readings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

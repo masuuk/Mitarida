@@ -1,0 +1,26 @@
+{
+  "name": "mob-water-mobile",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "latest",
+    "expo-status-bar": "latest",
+    "react": "latest",
+    "react-native": "0.83.0",
+    "@react-native-async-storage/async-storage": "latest",
+    "expo-file-system": "latest",
+    "expo-sharing": "latest",
+    "lucide-react-native": "latest",
+    "react-native-svg": "latest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true
+}
